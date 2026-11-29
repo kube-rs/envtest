@@ -8,8 +8,8 @@ jobs:
       - uses: actions/setup-go@v6
         with:
           go-version-file: 'go/go.mod'
-      - run: K8S_OPENAPI_ENABLED_VERSION=latest cargo build
-      - run: K8S_OPENAPI_ENABLED_VERSION=latest cargo t
+      - run: cargo build --tests
+      - run: cargo t
   docs-test:
     runs-on: ubuntu-latest
     steps:
