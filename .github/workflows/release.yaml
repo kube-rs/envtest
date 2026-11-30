@@ -38,4 +38,4 @@ jobs:
         run: cargo login ${{ secrets.CRATES_IO_API_TOKEN }}
 
       - name: cargo publish
-        run: cargo publish --all-features --allow-dirty
+        run: cargo publish --all-features --features k8s-openapi/latest --allow-dirty
