@@ -8,7 +8,7 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: 'go/go.mod'
-      - run: cargo build
+      - run: cargo build --tests
       - run: cargo t
   docs-test:
     runs-on: ubuntu-latest
