@@ -35,5 +35,5 @@ seq-macro = "0.3"
 rust2go = { version = "0.4.3", features = ["build"], optional = true }
 
 [package.metadata.docs.rs]
-features = ["kube", "_docsrs"]
+features = ["kube", "_docsrs", "k8s-openapi/latest"]
 no-default-features = true
