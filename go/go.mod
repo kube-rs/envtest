@@ -3,7 +3,7 @@ module envtest
 go 1.27.3
 
 require (
-	github.com/ihciah/rust2go v0.0.0-20261005011536-7f583ea205aa
+	github.com/ihciah/rust2go v0.4.4
 	k8s.io/apiextensions-apiserver v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
