@@ -9,7 +9,7 @@ license = "MIT/Apache-2.0"
 include = ["/src", "/go", "/build.rs"]
 
 [dependencies]
-rust2go = { version = "0.4.3", optional = true}
+rust2go = { version = "0.5.0", optional = true}
 serde = "1"
 serde_json = "1"
 thiserror = "2"
@@ -32,7 +32,7 @@ tokio-test = "0.4.5"
 seq-macro = "0.3"
 
 [build-dependencies]
-rust2go = { version = "0.4.3", features = ["build"], optional = true }
+rust2go = { version = "0.5.0", features = ["build"], optional = true }
 
 [package.metadata.docs.rs]
 features = ["kube", "_docsrs", "k8s-openapi/latest"]
